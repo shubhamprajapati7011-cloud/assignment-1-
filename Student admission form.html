@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+</head>
+<body>
+    <h2>Student Admission Form</h2>
+    <form >
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" ><br><br>
+
+        <!-- Age -->
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="1" max="100" placeholder="Enter your age" ><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male" >
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" ><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" ><br><br>
+
+        <!-- Contact Number -->
+        <label for="contact">Contact Number:</label><br>
+        <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" pattern="[0-9]{10}" ><br><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="3" cols="30" placeholder="Enter your address" ></textarea><br><br>
+
+        <!-- Course Selection -->
+        <label for="course">Course Selection:</label><br>
+        <select id="course" name="course" >
+            <option value="">--Select Course--</option>
+            <option value="BSc">B.Sc</option>
+            <option value="BA">B.A</option>
+            <option value="BCom">B.Com</option>
+            <option value="BTech">B.Tech</option>
+            <option value="MSc">M.Sc</option>
+            <option value="MA">M.A</option>
+        </select><br><br>
+
+        <!-- Previous Qualification -->
+        <label for="qualification">Previous Qualification:</label><br>
+        <input type="text" id="qualification" name="qualification" placeholder="e.g. 12th, Diploma" ><br><br>
+
+        <!-- Percentage / Marks -->
+        <label for="marks">Percentage / Marks:</label><br>
+        <input type="text" id="marks" name="marks" placeholder="e.g. 85% or 900/1000" ><br><br>
+
+        <!-- Upload Photo -->
+        <label for="photo">Upload Photo:</label><br>
+        <input type="file" id="photo" name="photo" accept="image/*" ><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
